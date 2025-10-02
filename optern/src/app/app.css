@@ -1,0 +1,10 @@
+.main-layout {
+  display: flex;
+}
+
+.content {
+  flex-grow: 1;
+  /* margin-left: 280px; */
+  /* padding: 20px; */
+  background-color: #f9faff;
+}
